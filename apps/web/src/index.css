@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #F8F8FC;
+  --surface-card: #FFFFFF;
+  --surface-low: #F3F2FA;
+  --surface-container: #ECEAF5;
+  --surface-high: #E4E1EE;
+  --surface-highest: #DDD9E8;
+
+  --primary: #3525CD;
+  --primary-hover: #4F46E5;
+  --primary-soft: #EEF2FF;
+  --on-primary-soft: #1E1B4B;
+
+  --secondary: #712AE2;
+  --secondary-soft: #F3E8FF;
+  --on-secondary-soft: #3B0764;
+
+  --text-primary: #1B1B24;
+  --text-secondary: #464555;
+  --text-muted: #6E6C7E;
+
+  --border-outline: #777587;
+  --border-hairline: #C7C4D8;
+
+  --success: #15803D;
+  --success-soft: #DCFCE7;
+  --on-success-soft: #14532D;
+
+  --warning: #B45309;
+  --warning-soft: #FEF3C7;
+  --on-warning-soft: #78350F;
+
+  --error: #BA1A1A;
+  --error-soft: #FFDAD6;
+  --on-error-soft: #93000A;
+}
+
+@layer base {
+  html {
+    font-family: 'Commissioner', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    color: var(--text-primary);
+    background-color: var(--bg-canvas);
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Poppins', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  }
+
+  code, pre, .font-mono-lumen {
+    font-family: 'Source Code Pro', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
