@@ -1,5 +1,6 @@
+
 export const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL?.trim() || 'http://localhost:4000/api/v1';
+  import.meta.env.VITE_API_BASE_URL?.trim() || 'https://lumen-1-xmll.onrender.com/api/v1';
 
 export class ApiClientError extends Error {
   public readonly status: number;
