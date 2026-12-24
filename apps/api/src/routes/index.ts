@@ -1,0 +1,32 @@
+import { Router } from 'express';
+import { analyticsRouter } from './analytics.routes.js';
+import { authRouter } from './auth.routes.js';
+import { doubtRouter } from './doubt.routes.js';
+import { examRouter } from './exam.routes.js';
+import { flashcardRouter } from './flashcard.routes.js';
+import { focusRouter } from './focus.routes.js';
+import { healthRouter } from './health.routes.js';
+import { mistakeRouter } from './mistake.routes.js';
+import { noteRouter } from './note.routes.js';
+import { plannerRouter } from './planner.routes.js';
+import { profileRouter } from './profile.routes.js';
+import { quizRouter } from './quiz.routes.js';
+import { revisionRouter } from './revision.routes.js';
+import { visualRouter } from './visual.routes.js';
+
+export const v1Router = Router();
+
+v1Router.use('/', healthRouter);
+v1Router.use('/auth', authRouter);
+v1Router.use('/profile', profileRouter);
+v1Router.use('/doubts', doubtRouter);
+v1Router.use('/notes', noteRouter);
+v1Router.use('/flashcards', flashcardRouter);
+v1Router.use('/quizzes', quizRouter);
+v1Router.use('/mistakes', mistakeRouter);
+v1Router.use('/planner', plannerRouter);
+v1Router.use('/revision', revisionRouter);
+v1Router.use('/focus', focusRouter);
+v1Router.use('/analytics', analyticsRouter);
+v1Router.use('/visual', visualRouter);
+v1Router.use('/exam', examRouter);
